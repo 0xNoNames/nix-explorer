@@ -39,7 +39,8 @@ jobs:
         run: |
           nix flake update infra # new channels.nix: picks up new NixOS releases
           nix run --verbose .#update-channels
-          nix build --print-build-logs .#site
+          # One build at a time: each packages-<channel> eval takes several GB, and parallel ones OOM-kill the runner.
+          nix build --print-build-logs --max-jobs 1 .#site
       - name: Stage the site
         # `result` points into the store, which is read-only and full of
         # symlinks; the upload action wants a plain writable directory.
