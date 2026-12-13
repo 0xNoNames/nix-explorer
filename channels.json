@@ -13,15 +13,15 @@
       "owner": "nix-community",
       "repo": "home-manager",
       "branch": "master",
-      "rev": "0b24159c6be524bdfa9f757e679c3d3f35cae85e",
-      "narHash": "sha256-BAeblF1vhRSieACIPO/f7nRQf3Sg+SjUnzUfTohkbkg="
+      "rev": "e07373d2912055ee814b53067971ab098ac153d6",
+      "narHash": "sha256-Pxvay1c8AFqkWxksNkV3MF1vt8HlNSbP+hqBeVnub4U="
     },
     "nix-darwin": {
       "owner": "nix-darwin",
       "repo": "nix-darwin",
       "branch": "master",
-      "rev": "7204741c725648d4b954553c856139a7569a379f",
-      "narHash": "sha256-/yr7V0tJzNGnTlTKwgC9R4iTCGrxPJGntqD9C9vg/Qw="
+      "rev": "0f13334274c6c670d300fbe7d1fef7d806e43465",
+      "narHash": "sha256-amLPYDVKrfowdE02xQ+YUFSn2QRn4NUXAwZWQIaOyL4="
     }
   },
   {
