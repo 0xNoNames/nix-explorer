@@ -6,15 +6,15 @@
       "owner": "NixOS",
       "repo": "nixpkgs",
       "branch": "nixos-unstable",
-      "rev": "39b5f66b5e5b20ccd09f8bb68dfb44126068fe94",
-      "narHash": "sha256-vrZ57D6py3H5lm1PIVOoIsn2MKetRMkXCz/YKuyb19A="
+      "rev": "0e38b80e89954d74990f056730ca713b6d95cdd6",
+      "narHash": "sha256-9v7b6pvlx1WyNgmmyRbquy/NZUev21epOQBK3x6jFUM="
     },
     "home-manager": {
       "owner": "nix-community",
       "repo": "home-manager",
       "branch": "master",
-      "rev": "14c7e02fed7854dc7b5deb2c146e0baa529cbc77",
-      "narHash": "sha256-SnH10KmTFiuQ/Tih/PLlodIQgxmX3IPPQ4m3S61WWPA="
+      "rev": "e101d9a9c6366e12006d2e540d8491b6396fe568",
+      "narHash": "sha256-thQ5ByiHf5zinfMJowaRq2KdJ9BIi/bqYUQ6l2/ZwkY="
     },
     "nix-darwin": {
       "owner": "nix-darwin",
@@ -31,8 +31,8 @@
       "owner": "NixOS",
       "repo": "nixpkgs",
       "branch": "nixos-26.11",
-      "rev": "58ac2f0e900fb9d4929b18f4e4c5864aeabeb978",
-      "narHash": "sha256-cYyke1a3amlesLdu33moyhg7741pkxk5mSHfta6kYyo="
+      "rev": "1a164748c5d5451df848db85587cb879247d700a",
+      "narHash": "sha256-SLcNXthx/POOy9VnQ0bF5uYRz3e6WL+MZzaslFSGesA="
     },
     "home-manager": {
       "owner": "nix-community",
