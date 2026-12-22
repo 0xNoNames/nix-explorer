@@ -13,8 +13,8 @@
       "owner": "nix-community",
       "repo": "home-manager",
       "branch": "master",
-      "rev": "1292bd7ad19090ec8257dbbc5ad5eda19e065f0a",
-      "narHash": "sha256-DVhh6FBWhNCP/NzgtHKktI8FXm163JDjpX1DCwShFcg="
+      "rev": "2bceff1495c3d01fd16f646361c7916b4c1a577c",
+      "narHash": "sha256-k43TF/UcOVGea9bDjoanhevvhwjc2xe+JACCdN8cMys="
     },
     "nix-darwin": {
       "owner": "nix-darwin",
