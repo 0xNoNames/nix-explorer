@@ -3,11 +3,11 @@
     "infra": {
       "flake": false,
       "locked": {
-        "lastModified": 1798022920,
-        "narHash": "sha256-/QON6BA3agzBjpMKvB340v6AhGkBUfmvwMddW1HrhSU=",
+        "lastModified": 1798074241,
+        "narHash": "sha256-eFOQSJ0ogtvgbcKNIuNicX+xMThn9ko81Xi4TLgpfiU=",
         "owner": "NixOS",
         "repo": "infra",
-        "rev": "4208e701d72aade23a5be705ff530f6c037c8e2a",
+        "rev": "9591a56b7d96fbb02fca303df532b4f0a023a4ad",
         "type": "github"
       },
       "original": {
