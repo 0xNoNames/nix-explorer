@@ -6,8 +6,8 @@
       "owner": "NixOS",
       "repo": "nixpkgs",
       "branch": "nixos-unstable",
-      "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-      "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE="
+      "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
+      "narHash": "sha256-2rvXFYkA23euPm2t5DRYd3QPDFRqZ29gRciOCJCUpuU="
     },
     "home-manager": {
       "owner": "nix-community",
@@ -20,8 +20,8 @@
       "owner": "nix-darwin",
       "repo": "nix-darwin",
       "branch": "master",
-      "rev": "193967a6b7ee10901e53b71eb3a8570f7519bfed",
-      "narHash": "sha256-8Wr9GxYa8qw1hUvZrAhEn4ajCYqEgOszpx+JADcBlWE="
+      "rev": "01dde221faa09bec1d8a34520c7dfba645eacb13",
+      "narHash": "sha256-OF24AGNBAzo46raRPbYagAlIXutoG8zq9kwn0zvukt0="
     }
   },
   {
