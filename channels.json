@@ -13,8 +13,8 @@
       "owner": "nix-community",
       "repo": "home-manager",
       "branch": "master",
-      "rev": "92be9b8251824b857fdc27ace1b413b00a3a53d3",
-      "narHash": "sha256-UJsOFe6Ii5MK8bjpIAvvWugGlc5MQIulBgBoJhVvVmI="
+      "rev": "74d075d0d6b249101f52b7c9c2ad9f3967442931",
+      "narHash": "sha256-EBfOTNraBMMW7TN1BMB571D4r5aC3E7eRLOfl+CaSck="
     },
     "nix-darwin": {
       "owner": "nix-darwin",
@@ -31,15 +31,15 @@
       "owner": "NixOS",
       "repo": "nixpkgs",
       "branch": "nixos-26.11",
-      "rev": "02a9f7a576edafdffba565cbfd9fabf5996e88f6",
-      "narHash": "sha256-uL+VwtefSFGHFkQv2/jqwzHQB7WsnK2KZAVAA5dggV8="
+      "rev": "32495c760d5d963a175b0048d9447612acc3574f",
+      "narHash": "sha256-nQAwnpTmcUIDa69zhFZA75nCjxIBDa08l4Eq1ZQAhQ0="
     },
     "home-manager": {
       "owner": "nix-community",
       "repo": "home-manager",
       "branch": "release-26.11",
-      "rev": "aa0a6b14241f00d344e1a56a9992a61be71b335a",
-      "narHash": "sha256-XPuF1O8pJPhSQf6oWBFROy2AvwzpNk4UUcANKglFFGI="
+      "rev": "0a8b6a3c81b1f10d5a1647229df97e0fbf57a421",
+      "narHash": "sha256-KfJZkyUMtOu1ktSzQ5/lIkfHbPC+oCgNRpyiIbhRy8c="
     },
     "nix-darwin": {
       "owner": "nix-darwin",
@@ -51,7 +51,7 @@
   },
   {
     "name": "nixos-26.05",
-    "status": "deprecated",
+    "status": "unmaintained",
     "nixpkgs": {
       "owner": "NixOS",
       "repo": "nixpkgs",
@@ -72,31 +72,6 @@
       "branch": "nix-darwin-26.05",
       "rev": "d31953cf55f9027a56e9be938daf5db8c5655663",
       "narHash": "sha256-53jIZEWNh96irEXhsMZFoNhLJgGSU3nYl1i4wFQHAsU="
-    }
-  },
-  {
-    "name": "nixos-25.11",
-    "status": "unmaintained",
-    "nixpkgs": {
-      "owner": "NixOS",
-      "repo": "nixpkgs",
-      "branch": "nixos-25.11",
-      "rev": "b6018f87da91d19d0ab4cf979885689b469cdd41",
-      "narHash": "sha256-twXPFqFsrrY5r28Zh7Homgcp2gUMBgQ6WDS98Q/3xFI="
-    },
-    "home-manager": {
-      "owner": "nix-community",
-      "repo": "home-manager",
-      "branch": "release-25.11",
-      "rev": "3ee51fbdac8c8bdfe1e7e1fcaba6520a563f394f",
-      "narHash": "sha256-QOD/CNm196nCJRheux/URi4/HE66fthdOMqCJoPP1Y0="
-    },
-    "nix-darwin": {
-      "owner": "nix-darwin",
-      "repo": "nix-darwin",
-      "branch": "nix-darwin-25.11",
-      "rev": "ebec37af18215214173c98cf6356d0aca24a2585",
-      "narHash": "sha256-Utk0zd8STPsUJPyjabhzPc5BpPodLTXrwkpXBHYnpeg="
     }
   }
 ]
