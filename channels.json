@@ -6,15 +6,15 @@
       "owner": "NixOS",
       "repo": "nixpkgs",
       "branch": "nixos-unstable",
-      "rev": "0a961f2ba865a8881a7689536f72d7a37a9b0c9b",
-      "narHash": "sha256-cFFBlN1oB3vUYCTO5xXnLITRXejvLt/Nu7qx63hJFRs="
+      "rev": "11059ad89cac3bcc4be50a035eeceb52e0545eec",
+      "narHash": "sha256-TbqgSnCgbXo0j6r/7eFWSHj5cYQFL4CGfG7kNivfRgU="
     },
     "home-manager": {
       "owner": "nix-community",
       "repo": "home-manager",
       "branch": "master",
-      "rev": "74d075d0d6b249101f52b7c9c2ad9f3967442931",
-      "narHash": "sha256-EBfOTNraBMMW7TN1BMB571D4r5aC3E7eRLOfl+CaSck="
+      "rev": "ac63180fc2341417bb311f18ef021fe1ec2dcb9c",
+      "narHash": "sha256-YA3nXMeAvFSJS+EE3YsEqKlcpqaScnBhdDHcjNKgaKI="
     },
     "nix-darwin": {
       "owner": "nix-darwin",
